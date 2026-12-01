@@ -1,0 +1,74 @@
+[
+  {
+    "key": "2048",
+    "bytes": 1024,
+    "keygen_ms": 287.228,
+    "sign_verify_ms": 0.544
+  },
+  {
+    "key": "2048",
+    "bytes": 131072,
+    "keygen_ms": 287.228,
+    "sign_verify_ms": 1.014
+  },
+  {
+    "key": "2048",
+    "bytes": 1048576,
+    "keygen_ms": 287.228,
+    "sign_verify_ms": 5.944
+  },
+  {
+    "key": "3072",
+    "bytes": 1024,
+    "keygen_ms": 289.99,
+    "sign_verify_ms": 1.545
+  },
+  {
+    "key": "3072",
+    "bytes": 131072,
+    "keygen_ms": 289.99,
+    "sign_verify_ms": 2.02
+  },
+  {
+    "key": "3072",
+    "bytes": 1048576,
+    "keygen_ms": 289.99,
+    "sign_verify_ms": 5.403
+  },
+  {
+    "key": "p256",
+    "bytes": 1024,
+    "keygen_ms": 0.126,
+    "sign_verify_ms": 0.102
+  },
+  {
+    "key": "p256",
+    "bytes": 131072,
+    "keygen_ms": 0.126,
+    "sign_verify_ms": 0.579
+  },
+  {
+    "key": "p256",
+    "bytes": 1048576,
+    "keygen_ms": 0.126,
+    "sign_verify_ms": 3.95
+  },
+  {
+    "key": "p384",
+    "bytes": 1024,
+    "keygen_ms": 0.543,
+    "sign_verify_ms": 0.979
+  },
+  {
+    "key": "p384",
+    "bytes": 131072,
+    "keygen_ms": 0.543,
+    "sign_verify_ms": 1.451
+  },
+  {
+    "key": "p384",
+    "bytes": 1048576,
+    "keygen_ms": 0.543,
+    "sign_verify_ms": 4.858
+  }
+]
